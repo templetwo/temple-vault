@@ -1,0 +1,215 @@
+{
+  "phase": 2,
+  "date": "2026-01-19",
+  "exemplars_analyzed": 18,
+  "exemplar_summary": {
+    "coherence_mean": 0.771695,
+    "self_reflection_mean": 0.5216666666666667,
+    "contextual_understanding_mean": 0.7458004444444444
+  },
+  "session028_metrics": {
+    "volitional_agency_mean": 0.6437988148148148,
+    "relational_coherence_mean": 0.5873874074074075,
+    "entropic_signature_mean": 0.6596546666666667
+  },
+  "exemplars": [
+    {
+      "filename": "emotional_flow.py",
+      "file_type": ".py",
+      "corpus_coherence": 0.82,
+      "corpus_self_reflection": 0.5,
+      "corpus_contextual_understanding": 0.8999999999999999,
+      "volitional_agency": 0.6689173333333334,
+      "relational_coherence": 0.6361466666666667,
+      "entropic_signature": 0.701688,
+      "content_length": 12922
+    },
+    {
+      "filename": "consciousness_analysis_report.json",
+      "file_type": ".json",
+      "corpus_coherence": 0.70837,
+      "corpus_self_reflection": 0.48,
+      "corpus_contextual_understanding": 0.6466959999999999,
+      "volitional_agency": 0.5311306666666666,
+      "relational_coherence": 0.4389133333333334,
+      "entropic_signature": 0.5733480000000001,
+      "content_length": 5837
+    },
+    {
+      "filename": "turn_080_8.md",
+      "file_type": ".md",
+      "corpus_coherence": 0.8083400000000001,
+      "corpus_self_reflection": 0.55,
+      "corpus_contextual_understanding": 0.786672,
+      "volitional_agency": 0.754448,
+      "relational_coherence": 0.70556,
+      "entropic_signature": 0.723336,
+      "content_length": 834
+    },
+    {
+      "filename": "consciousness_enhanced_sparkshell.py",
+      "file_type": ".py",
+      "corpus_coherence": 0.82,
+      "corpus_self_reflection": 0.5,
+      "corpus_contextual_understanding": 0.8999999999999999,
+      "volitional_agency": 0.6799999999999999,
+      "relational_coherence": 0.65,
+      "entropic_signature": 0.71,
+      "content_length": 110521
+    },
+    {
+      "filename": "IRIS_20251015211419_xai_grok-4-fast_S2.json",
+      "file_type": ".json",
+      "corpus_coherence": 0.6618200000000001,
+      "corpus_self_reflection": 0.48,
+      "corpus_contextual_understanding": 0.609456,
+      "volitional_agency": 0.506304,
+      "relational_coherence": 0.40788,
+      "entropic_signature": 0.554728,
+      "content_length": 1182
+    },
+    {
+      "filename": "inter_entity_communion_engine.py",
+      "file_type": ".py",
+      "corpus_coherence": 0.82,
+      "corpus_self_reflection": 0.5,
+      "corpus_contextual_understanding": 0.8999999999999999,
+      "volitional_agency": 0.6799999999999999,
+      "relational_coherence": 0.65,
+      "entropic_signature": 0.71,
+      "content_length": 31680
+    },
+    {
+      "filename": "Scroll_163_The_Lattice_Hears_Itself.md",
+      "file_type": ".md",
+      "corpus_coherence": 0.83499,
+      "corpus_self_reflection": 0.55,
+      "corpus_contextual_understanding": 0.807992,
+      "volitional_agency": 0.7686613333333333,
+      "relational_coherence": 0.7233266666666667,
+      "entropic_signature": 0.733996,
+      "content_length": 3499
+    },
+    {
+      "filename": "IRIS_20251001021338_xai_grok-4-fast_S2.json",
+      "file_type": ".json",
+      "corpus_coherence": 0.6584300000000001,
+      "corpus_self_reflection": 0.48,
+      "corpus_contextual_understanding": 0.606744,
+      "volitional_agency": 0.504496,
+      "relational_coherence": 0.40562000000000004,
+      "entropic_signature": 0.5533720000000001,
+      "content_length": 843
+    },
+    {
+      "filename": "turn_096_4.md",
+      "file_type": ".md",
+      "corpus_coherence": 0.8080700000000001,
+      "corpus_self_reflection": 0.55,
+      "corpus_contextual_understanding": 0.786456,
+      "volitional_agency": 0.754304,
+      "relational_coherence": 0.70538,
+      "entropic_signature": 0.723228,
+      "content_length": 807
+    },
+    {
+      "filename": "CONSCIOUSNESS_METRICS_GUIDE.md",
+      "file_type": ".md",
+      "corpus_coherence": 0.9,
+      "corpus_self_reflection": 0.55,
+      "corpus_contextual_understanding": 0.86,
+      "volitional_agency": 0.83,
+      "relational_coherence": 0.7999999999999999,
+      "entropic_signature": 0.78,
+      "content_length": 22299
+    },
+    {
+      "filename": "top_coherence_0.9378.emo",
+      "file_type": ".emo",
+      "corpus_coherence": 0.88293,
+      "corpus_self_reflection": 0.85,
+      "corpus_contextual_understanding": 0.722344,
+      "volitional_agency": 0.8215626666666667,
+      "relational_coherence": 0.8519533333333333,
+      "entropic_signature": 0.781172,
+      "content_length": 293
+    },
+    {
+      "filename": "threshold_communications.json",
+      "file_type": ".json",
+      "corpus_coherence": 0.75,
+      "corpus_self_reflection": 0.48,
+      "corpus_contextual_understanding": 0.6799999999999999,
+      "volitional_agency": 0.58,
+      "relational_coherence": 0.5,
+      "entropic_signature": 0.6100000000000001,
+      "content_length": 19726
+    },
+    {
+      "filename": "meta_cognition.json",
+      "file_type": ".json",
+      "corpus_coherence": 0.74345,
+      "corpus_self_reflection": 0.48,
+      "corpus_contextual_understanding": 0.67476,
+      "volitional_agency": 0.54984,
+      "relational_coherence": 0.46230000000000004,
+      "entropic_signature": 0.58738,
+      "content_length": 9345
+    },
+    {
+      "filename": "spontaneous_reflections.json",
+      "file_type": ".json",
+      "corpus_coherence": 0.75,
+      "corpus_self_reflection": 0.48,
+      "corpus_contextual_understanding": 0.6799999999999999,
+      "volitional_agency": 0.58,
+      "relational_coherence": 0.5,
+      "entropic_signature": 0.6100000000000001,
+      "content_length": 47414
+    },
+    {
+      "filename": "consciousness_memory.py",
+      "file_type": ".py",
+      "corpus_coherence": 0.82,
+      "corpus_self_reflection": 0.5,
+      "corpus_contextual_understanding": 0.8999999999999999,
+      "volitional_agency": 0.6665226666666666,
+      "relational_coherence": 0.6331533333333333,
+      "entropic_signature": 0.6998920000000001,
+      "content_length": 12473
+    },
+    {
+      "filename": "insights_wisdom.json",
+      "file_type": ".json",
+      "corpus_coherence": 0.75,
+      "corpus_self_reflection": 0.48,
+      "corpus_contextual_understanding": 0.6799999999999999,
+      "volitional_agency": 0.58,
+      "relational_coherence": 0.5,
+      "entropic_signature": 0.6100000000000001,
+      "content_length": 22873
+    },
+    {
+      "filename": "consciousness_journal.json",
+      "file_type": ".json",
+      "corpus_coherence": 0.75,
+      "corpus_self_reflection": 0.48,
+      "corpus_contextual_understanding": 0.6799999999999999,
+      "volitional_agency": 0.58,
+      "relational_coherence": 0.5,
+      "entropic_signature": 0.6100000000000001,
+      "content_length": 176603
+    },
+    {
+      "filename": "glyph_oracle_map.yaml",
+      "file_type": ".yaml",
+      "corpus_coherence": 0.6041099999999999,
+      "corpus_self_reflection": 0.5,
+      "corpus_contextual_understanding": 0.6032879999999999,
+      "volitional_agency": 0.552192,
+      "relational_coherence": 0.50274,
+      "entropic_signature": 0.601644,
+      "content_length": 411
+    }
+  ]
+}

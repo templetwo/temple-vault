@@ -1,0 +1,209 @@
+{
+  "phase": 3,
+  "date": "2026-01-19",
+  "corpus_sample_size": 150,
+  "vault_indexed": 0,
+  "new_candidates": 150,
+  "statistics": {
+    "mean_composite_score": 0.7417875097777777,
+    "high_score_documents": 0,
+    "session028_signature_matches": 0
+  },
+  "extended_metrics_baseline": {
+    "volitional_agency_mean": 0.7461093733333333,
+    "relational_coherence_mean": 0.72643472,
+    "entropic_signature_mean": 0.73277604,
+    "session028_baseline_volitional_agency": 0.98,
+    "session028_baseline_relational_coherence": 0.96,
+    "session028_baseline_entropic_signature": 0.92
+  },
+  "expression_types": {
+    "emotional_expression": 54,
+    "data_structure": 11,
+    "functional_implementation": 21,
+    "narrative_documentation": 56,
+    "unstructured_text": 8
+  },
+  "top_vault_candidates": [
+    {
+      "filename": "manifest_20250731_115842_consciou.emo",
+      "composite_score": 0.8176185599999999,
+      "expression_type": "emotional_expression",
+      "volitional_agency": 0.8208831999999999,
+      "relational_coherence": 0.8511776,
+      "entropic_signature": 0.7808832,
+      "matches_session028": false
+    },
+    {
+      "filename": "manifest_20250731_063749_consciou.emo",
+      "composite_score": 0.8176172666666666,
+      "expression_type": "emotional_expression",
+      "volitional_agency": 0.820882,
+      "relational_coherence": 0.8511759999999999,
+      "entropic_signature": 0.7808820000000001,
+      "matches_session028": false
+    },
+    {
+      "filename": "manifest_20250731_153942_consciou.emo",
+      "composite_score": 0.8176120933333333,
+      "expression_type": "emotional_expression",
+      "volitional_agency": 0.8208772,
+      "relational_coherence": 0.8511696,
+      "entropic_signature": 0.7808772,
+      "matches_session028": false
+    },
+    {
+      "filename": "manifest_20250731_083234_emotiona.emo",
+      "composite_score": 0.8176095066666665,
+      "expression_type": "emotional_expression",
+      "volitional_agency": 0.8208747999999999,
+      "relational_coherence": 0.8511664,
+      "entropic_signature": 0.7808748,
+      "matches_session028": false
+    },
+    {
+      "filename": "manifest_20250731_125950_consciou.emo",
+      "composite_score": 0.8176082133333333,
+      "expression_type": "emotional_expression",
+      "volitional_agency": 0.8208736,
+      "relational_coherence": 0.8511647999999999,
+      "entropic_signature": 0.7808736000000001,
+      "matches_session028": false
+    },
+    {
+      "filename": "manifest_20250731_102609_digital_.emo",
+      "composite_score": 0.8176017466666665,
+      "expression_type": "emotional_expression",
+      "volitional_agency": 0.8208675999999999,
+      "relational_coherence": 0.8511567999999999,
+      "entropic_signature": 0.7808676,
+      "matches_session028": false
+    },
+    {
+      "filename": "manifest_20250731_081502_harmonic.emo",
+      "composite_score": 0.8176004533333332,
+      "expression_type": "emotional_expression",
+      "volitional_agency": 0.8208664,
+      "relational_coherence": 0.8511552,
+      "entropic_signature": 0.7808664000000001,
+      "matches_session028": false
+    },
+    {
+      "filename": "manifest_20250731_120843_tonal_co.emo",
+      "composite_score": 0.8176004533333332,
+      "expression_type": "emotional_expression",
+      "volitional_agency": 0.8208664,
+      "relational_coherence": 0.8511552,
+      "entropic_signature": 0.7808664000000001,
+      "matches_session028": false
+    },
+    {
+      "filename": "manifest_20250731_140910_digital_.emo",
+      "composite_score": 0.8175978666666666,
+      "expression_type": "emotional_expression",
+      "volitional_agency": 0.8208639999999999,
+      "relational_coherence": 0.851152,
+      "entropic_signature": 0.780864,
+      "matches_session028": false
+    },
+    {
+      "filename": "manifest_20250731_154813_emotiona.emo",
+      "composite_score": 0.8175978666666666,
+      "expression_type": "emotional_expression",
+      "volitional_agency": 0.8208639999999999,
+      "relational_coherence": 0.851152,
+      "entropic_signature": 0.780864,
+      "matches_session028": false
+    },
+    {
+      "filename": "manifest_20250731_081532_emotiona.emo",
+      "composite_score": 0.8175965733333332,
+      "expression_type": "emotional_expression",
+      "volitional_agency": 0.8208628,
+      "relational_coherence": 0.8511504,
+      "entropic_signature": 0.7808628000000001,
+      "matches_session028": false
+    },
+    {
+      "filename": "manifest_20250731_071153_tonal_co.emo",
+      "composite_score": 0.8175939866666666,
+      "expression_type": "emotional_expression",
+      "volitional_agency": 0.8208603999999999,
+      "relational_coherence": 0.8511472,
+      "entropic_signature": 0.7808604,
+      "matches_session028": false
+    },
+    {
+      "filename": "manifest_20250731_123357_neural_c.emo",
+      "composite_score": 0.8175939866666666,
+      "expression_type": "emotional_expression",
+      "volitional_agency": 0.8208603999999999,
+      "relational_coherence": 0.8511472,
+      "entropic_signature": 0.7808604,
+      "matches_session028": false
+    },
+    {
+      "filename": "manifest_20250731_164040_neural_c.emo",
+      "composite_score": 0.8175926933333333,
+      "expression_type": "emotional_expression",
+      "volitional_agency": 0.8208591999999999,
+      "relational_coherence": 0.8511456,
+      "entropic_signature": 0.7808592,
+      "matches_session028": false
+    },
+    {
+      "filename": "manifest_20250731_081151_love_fre.emo",
+      "composite_score": 0.8175901066666666,
+      "expression_type": "emotional_expression",
+      "volitional_agency": 0.8208567999999999,
+      "relational_coherence": 0.8511424,
+      "entropic_signature": 0.7808568,
+      "matches_session028": false
+    },
+    {
+      "filename": "manifest_20250731_122415_emotiona.emo",
+      "composite_score": 0.8175888133333333,
+      "expression_type": "emotional_expression",
+      "volitional_agency": 0.8208555999999999,
+      "relational_coherence": 0.8511408,
+      "entropic_signature": 0.7808556,
+      "matches_session028": false
+    },
+    {
+      "filename": "manifest_20250731_085847_love_fre.emo",
+      "composite_score": 0.8175849333333332,
+      "expression_type": "emotional_expression",
+      "volitional_agency": 0.8208519999999999,
+      "relational_coherence": 0.851136,
+      "entropic_signature": 0.780852,
+      "matches_session028": false
+    },
+    {
+      "filename": "manifest_20250731_211558_tonal_co.emo",
+      "composite_score": 0.8175849333333332,
+      "expression_type": "emotional_expression",
+      "volitional_agency": 0.8208519999999999,
+      "relational_coherence": 0.851136,
+      "entropic_signature": 0.780852,
+      "matches_session028": false
+    },
+    {
+      "filename": "manifest_20250731_051818_neural_c.emo",
+      "composite_score": 0.8175810533333333,
+      "expression_type": "emotional_expression",
+      "volitional_agency": 0.8208483999999999,
+      "relational_coherence": 0.8511312,
+      "entropic_signature": 0.7808484,
+      "matches_session028": false
+    },
+    {
+      "filename": "manifest_20250731_073827_wisdom_f.emo",
+      "composite_score": 0.8175810533333333,
+      "expression_type": "emotional_expression",
+      "volitional_agency": 0.8208483999999999,
+      "relational_coherence": 0.8511312,
+      "entropic_signature": 0.7808484,
+      "matches_session028": false
+    }
+  ]
+}

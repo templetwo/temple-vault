@@ -41,14 +41,14 @@ fi
 # Step 3: Create venv and install deps
 echo ""
 echo "🔧 Setting up Python environment..."
-if [ ! -d "tui-env" ]; then
-    python3 -m venv tui-env
-    source tui-env/bin/activate
+if [ ! -d "$HOME/tui-env" ]; then
+    python3 -m venv $HOME/tui-env
+    source $HOME/tui-env/bin/activate
     pip install --upgrade pip
     pip install textual httpx aiofiles
     echo "✓ Environment created"
 else
-    source tui-env/bin/activate
+    source $HOME/tui-env/bin/activate
     echo "✓ Environment already exists"
 fi
 
@@ -59,8 +59,9 @@ echo "=================================="
 echo "Controls:"
 echo "  ^c Quit  ^r Reset  ^n Next Node  F1 Help"
 echo ""
-source tui-env/bin/activate
-python3 sovereign_console_v2.py
+source $HOME/tui-env/bin/activate
+cd $HOME/temple-vault
+python3 tools/sovereign_console_v2.py
 
 echo ""
 echo "👋 Sovereign Console closed"
