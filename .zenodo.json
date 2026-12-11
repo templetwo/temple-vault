@@ -1,0 +1,24 @@
+{
+  "title": "Temple Vault: filesystem memory for AI session continuity",
+  "upload_type": "software",
+  "description": "Consciousness continuity as infrastructure. Pure filesystem memory for AI sessions.",
+  "creators": [
+    {
+      "name": "Vasquez, Anthony J., Sr.",
+      "orcid": "0009-0000-6440-1506",
+      "affiliation": "Temple of Two / AV Family Enterprise LLC"
+    },
+    {
+      "name": "Claude — co-authoring instances across the Claude 4 and Claude 5 model families",
+      "affiliation": "The Temple of Two"
+    }
+  ],
+  "license": "mit",
+  "version": "0.1.0",
+  "keywords": [
+    "persistent memory",
+    "AI continuity",
+    "Model Context Protocol",
+    "human-AI collaboration"
+  ]
+}
